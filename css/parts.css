@@ -175,6 +175,7 @@
     right: 0;
     bottom: 0;
     z-index: 2;
+	transform: translateX(60px);
 }
 
 #page-top a {
@@ -191,6 +192,32 @@
 
 #page-top a:hover {
     background-color: #777;
+}
+
+#page-top.L-move {
+    animation: LeftAnime 0.3s forwards;
+}
+
+@keyframes LeftAnime {
+    from {
+        transform: translateX(60px);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+#page-top.R-move {
+    animation: RightAnime 0.3s forwards;
+}
+
+@keyframes RightAnime {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(60px);
+    }
 }
 
 /*--------------Menu--------------*/

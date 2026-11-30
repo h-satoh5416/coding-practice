@@ -48,3 +48,18 @@ function closeMenu() {
     menu.classList.remove("active");
     navi.classList.remove("panelactive");
 };
+
+/*------------ページトップリンク------------*/
+const pagetop = document.querySelector("#page-top");
+
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 200) {
+        pagetop.classList.add("L-move");
+        pagetop.classList.remove("R-move");
+    } else {
+        if (pagetop.classList.contains("L-move")) {
+            pagetop.classList.remove("L-move");
+            pagetop.classList.add("R-move");
+        }
+    }
+});
