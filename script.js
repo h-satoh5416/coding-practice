@@ -27,10 +27,16 @@ const navi = document.querySelector("#g-nav");
 
 menu.addEventListener("click", () => {
     toggleMenu();
+    if (menu.classList.contains("active")) {
+        menu.setAttribute("aria-expanded", "true");
+    } else {
+        menu.setAttribute("aria-expanded", "false");
+    }
 });
 
 navi.addEventListener("click", () => {
     closeMenu();
+    menu.setAttribute("aria-expanded", "false");
 });
 
 function toggleMenu() {
