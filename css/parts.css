@@ -266,10 +266,12 @@
     background-color: #eb6100;
     bottom: -100%;
     transition: all 0.6s;
+    visibility: hidden;
 }
 
 #g-nav.panelactive {
     bottom: 0;
+    visibility: visible;
 }
 
 #g-nav ul {
