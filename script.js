@@ -1,3 +1,21 @@
+/*------------ローディング画面------------*/
+
+const loadingLogo = document.querySelector("#loading-logo");
+const loading = document.querySelector("#loading");
+
+window.addEventListener("load", () => {
+    setTimeout(() => {
+        loadingLogo.classList.add("fade-out");
+    }, 1200);
+
+    setTimeout(() => {
+        loading.classList.add("fade-out")
+        loading.addEventListener("animationend", () => {
+            document.body.classList.add("appear");
+        });
+    }, 1500);
+});
+
 /*------------アコーディオン------------*/
 
 const accordions = document.querySelectorAll(".accordion-area .title");
