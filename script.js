@@ -82,3 +82,35 @@ window.addEventListener("scroll", () => {
         }
     }
 });
+
+/*--------------背景が伸びて消える動き--------------*/
+const bgextendTriggers = document.querySelectorAll(".bgextendTrigger");
+const bgappearTriggers = document.querySelectorAll(".bgappearTrigger");
+
+window.addEventListener("load", () => {
+    scrollAnimation();
+});
+
+window.addEventListener("scroll", () => {
+    scrollAnimation();
+});
+
+function scrollAnimation() {
+    toggleAnimationClass(bgextendTriggers, "bgextend");
+    toggleAnimationClass(bgappearTriggers, "bgappear");
+}
+
+function  toggleAnimationClass(elements, className) {
+    elements.forEach(element => {
+        const elPosition = element.getBoundingClientRect();
+        const windowHeight = window.innerHeight;
+        const isInview = elPosition.top <= windowHeight + 50 && elPosition.bottom >= -50;
+
+        if (isInview) {
+            element.classList.add(className);
+        } else {
+            element.classList.remove(className);
+        }
+    });
+}
+
