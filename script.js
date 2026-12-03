@@ -10,7 +10,8 @@ window.addEventListener("load", () => {
 
     setTimeout(() => {
         loading.classList.add("fade-out")
-        loading.addEventListener("animationend", () => {
+        loading.addEventListener("animationend", (event) => {
+            if (event.target !== loading) return;
             document.body.classList.add("appear");
         });
     }, 1500);
