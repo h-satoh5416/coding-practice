@@ -487,3 +487,21 @@ body.appear .wrapper {
         opacity: 1;
     }
 }
+
+/*--------------フェードアップ--------------*/
+
+.fadeUp {
+    animation: fadeUpAnime 0.5s forwards;
+    opacity: 0;
+}
+
+@keyframes fadeUpAnime {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

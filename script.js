@@ -87,6 +87,7 @@ window.addEventListener("scroll", () => {
 const bgextendTriggers = document.querySelectorAll(".bgextendTrigger");
 const bgappearTriggers = document.querySelectorAll(".bgappearTrigger");
 const flipTriggers = document.querySelectorAll(".flipTrigger");
+const fadeUpTriggers = document.querySelectorAll(".fadeUpTrigger");
 
 window.addEventListener("load", () => {
     const wrapper = document.querySelector(".wrapper");
@@ -105,6 +106,7 @@ function scrollAnimation() {
     toggleAnimationClass(bgextendTriggers, "bgextend");
     toggleAnimationClass(bgappearTriggers, "bgappear");
     toggleAnimationClass(flipTriggers, "flip");
+    toggleAnimationClass(fadeUpTriggers, "fadeUp");
 }
 
 function  toggleAnimationClass(elements, className) {
