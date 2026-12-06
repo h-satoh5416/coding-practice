@@ -469,3 +469,21 @@ body.appear .wrapper {
         opacity: 1;
     }
 }
+
+/*--------------フリップ--------------*/
+
+.flip {
+    animation: flipAnime 0.5s forwards;
+    opacity: 0;
+}
+
+@keyframes flipAnime {
+    from {
+        transform: perspective(600px) rotateY(30deg);
+        opacity: 0;
+    }
+    to {
+        transform: perspective(600px) rotateY(0deg);
+        opacity: 1;
+    }
+}

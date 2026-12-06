@@ -83,9 +83,10 @@ window.addEventListener("scroll", () => {
     }
 });
 
-/*--------------背景が伸びて消える動き--------------*/
+/*--------------スクロール時の動き--------------*/
 const bgextendTriggers = document.querySelectorAll(".bgextendTrigger");
 const bgappearTriggers = document.querySelectorAll(".bgappearTrigger");
+const flipTriggers = document.querySelectorAll(".flipTrigger");
 
 window.addEventListener("load", () => {
     const wrapper = document.querySelector(".wrapper");
@@ -103,6 +104,7 @@ window.addEventListener("scroll", () => {
 function scrollAnimation() {
     toggleAnimationClass(bgextendTriggers, "bgextend");
     toggleAnimationClass(bgappearTriggers, "bgappear");
+    toggleAnimationClass(flipTriggers, "flip");
 }
 
 function  toggleAnimationClass(elements, className) {
