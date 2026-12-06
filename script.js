@@ -88,7 +88,12 @@ const bgextendTriggers = document.querySelectorAll(".bgextendTrigger");
 const bgappearTriggers = document.querySelectorAll(".bgappearTrigger");
 
 window.addEventListener("load", () => {
-    scrollAnimation();
+    const wrapper = document.querySelector(".wrapper");
+
+    wrapper.addEventListener("animationstart", (event) => {
+        if (event.target !== wrapper) return;
+        scrollAnimation();
+    });
 });
 
 window.addEventListener("scroll", () => {
