@@ -113,7 +113,7 @@ function  toggleAnimationClass(elements, className) {
     elements.forEach(element => {
         const elPosition = element.getBoundingClientRect();
         const windowHeight = window.innerHeight;
-        const isInview = elPosition.top <= windowHeight + 50 && elPosition.bottom >= -50;
+        const isInview = elPosition.top <= windowHeight + 50;
 
         if (isInview) {
             element.classList.add(className);
