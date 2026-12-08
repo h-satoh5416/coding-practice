@@ -156,8 +156,8 @@ function currentNav() {
     let currentSectionId = "";
 
     sections.forEach(section => {
-        const sectionRect = section.getBoundingClientRect();
-        if (sectionRect.top <= window.innerHeight) {
+        const sectionRect = section.getBoundingClientRect().top;
+        if (sectionRect <= 200) {
             currentSectionId = section.id;
         }
     });
