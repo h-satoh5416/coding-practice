@@ -505,3 +505,8 @@ body.appear .wrapper {
         opacity: 1;
     }
 }
+
+.flipTrigger,
+.fadeUpTrigger {
+    opacity: 0;
+}
