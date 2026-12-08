@@ -142,3 +142,30 @@ function  toggleAnimationClass(elements, className) {
         }
     });
 }
+
+/*--------------pc-nav の文字色の切り替え--------------*/
+
+const naviLinks = document.querySelectorAll("#pc-nav a");
+const sections = document.querySelectorAll("#vision, #service, #about, #faq, #contact");
+
+window.addEventListener("scroll", () => {
+    currentNav()
+});
+
+function currentNav() {
+    let currentSectionId = "";
+
+    sections.forEach(section => {
+        const sectionRect = section.getBoundingClientRect();
+        if (sectionRect.top <= window.innerHeight) {
+            currentSectionId = section.id;
+        }
+    });
+
+    naviLinks.forEach(link => {
+        link.classList.toggle(
+            "scroll-point",
+            link.getAttribute("href") === "#" + currentSectionId
+        );
+    });
+}
