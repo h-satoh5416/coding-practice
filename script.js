@@ -17,6 +17,26 @@ window.addEventListener("load", () => {
     }, 1500);
 });
 
+/*--------------プログレスバー--------------*/
+
+const progressBar = document.querySelector("#scroll-progress");
+
+window.addEventListener("load", () => {
+   scrollProgress() 
+});
+
+window.addEventListener("scroll", () => {
+   scrollProgress() 
+});
+
+function scrollProgress() {
+    const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = (window.scrollY/scrollHeight) * 100;
+
+    progressBar.style.width = progress + "%";
+}
+
+
 /*------------アコーディオン------------*/
 
 const accordions = document.querySelectorAll(".accordion-area .title");
@@ -122,4 +142,3 @@ function  toggleAnimationClass(elements, className) {
         }
     });
 }
-
