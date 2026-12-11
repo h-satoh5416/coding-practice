@@ -22,6 +22,12 @@ body {
     overflow-wrap: break-word;
 }
 
+@media screen and (max-width:768px) {
+body{
+	font-size:0.8rem;
+	}
+}
+
 ul {
     list-style: none;
 }
@@ -182,6 +188,12 @@ h2 {
 
 #topics h2 {
     font-size: 1.5rem;
+}
+
+@media screen and (max-width:768px) {
+    #topics {
+        margin-bottom: 100px;
+    }
 }
 
 /*--------------Vision--------------*/

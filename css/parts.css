@@ -156,6 +156,41 @@ body.appear .wrapper {
     }
 }
 
+@media screen and (max-width:768px) {
+    .slider-window {
+        height: auto;
+        overflow: visible;
+    }
+
+    .slider {
+        padding: 20px;
+        animation: none;
+    }
+
+    .slider li {
+        height: auto;
+        border-bottom: 1px dashed #ccc;
+    }
+
+    .slider li:nth-child(3) {
+        border-bottom: none;
+    }
+
+    .slider li:last-child {
+        display: none;
+    }
+
+    .slider a {
+        display: block;
+    }
+
+    .slider time {
+        display: block;
+        padding-bottom: 10px;
+        line-height: 1.5rem;
+    }
+}
+
 /*--------------ボタン--------------*/
 
 .btn {
