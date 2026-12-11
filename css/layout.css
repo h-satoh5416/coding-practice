@@ -107,8 +107,8 @@ h2 {
 #top-main {
     position: fixed;
     width: 90%;
-    height: 90%;
-    top: 0;
+    height: 80%;
+    top: 10%;
     left: 5%;
     padding-top: 100px;
     background: url(../img/main.jpg) no-repeat center;
@@ -126,7 +126,7 @@ h2 {
 .container {
     position: relative;
     z-index: 1;
-    margin-top: 90vh;
+    margin-top: 100vh;
     background: #fff;
 }
 
