@@ -428,6 +428,24 @@ h2 {
     width: 65%;
 }
 
+@media screen and (max-width:768px) {
+    #about {
+        margin-bottom: 100px;
+    }
+}
+
+@media screen and (max-width:590px) {
+    #about .about-list dl dt {
+        padding-left: 10px;
+    }
+}
+
+@media screen and (max-width:550px) {
+    #about h2 {
+        margin-bottom: 50px;
+    }
+}
+
 /*--------------Faq--------------*/
 
 .faq-img {
