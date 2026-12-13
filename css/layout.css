@@ -588,6 +588,23 @@ h2 {
     color: #fff;
 }
 
+@media screen and (max-width:768px) {
+    #contact .form-list dt {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #contact .form-list dd {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:550px) {
+    #contact h2 {
+        margin-bottom: 50px;
+    }
+}
+
 /*--------------Footer--------------*/
 
 #footer {
