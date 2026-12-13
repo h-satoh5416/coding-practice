@@ -409,6 +409,12 @@ body.appear .wrapper {
     font-size: 0.9rem;
 }
 
+@media screen and (max-width:550px) {
+.openbtn span:nth-of-type(2) {
+    font-size: 0.875rem;
+    }    
+}
+
 .openbtn span:nth-of-type(3) {
     top: 48px;
 }
