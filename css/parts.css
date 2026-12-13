@@ -311,6 +311,12 @@ body.appear .wrapper {
     margin: 0;
 }
 
+@media screen and (max-width:768px) {    
+    .accordion-area .title {
+        font-size: 0.9rem;
+    }
+}
+
 /*--------------ページトップへの固定リンク--------------*/
 
 #page-top {

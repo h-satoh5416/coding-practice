@@ -480,6 +480,33 @@ h2 {
     margin-bottom: 100px;
 }
 
+@media screen and (max-width:768px) {
+    .faq-img,
+    .faq-img::after {
+        height: 35vh;
+    }
+}
+
+@media screen and (max-width:550px) {
+    .faq-img,
+    .faq-img::after {
+        height: 20vh;
+    }
+
+    .faq-img {
+        margin: 0 0 100px 25%;
+    }
+
+    #faq {
+        margin-bottom: 100px;
+    }
+
+    #faq h2 {
+        margin-bottom: 50px;
+    }
+
+}
+
 /*--------------Contact--------------*/
 
 #contact {
