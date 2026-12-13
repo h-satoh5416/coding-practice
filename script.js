@@ -148,6 +148,10 @@ function  toggleAnimationClass(elements, className) {
 const naviLinks = document.querySelectorAll("#pc-nav a");
 const sections = document.querySelectorAll("#vision, #service, #about, #faq, #contact");
 
+window.addEventListener("load", () => {
+    currentNav()
+});
+
 window.addEventListener("scroll", () => {
     currentNav()
 });
