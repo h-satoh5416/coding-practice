@@ -1,3 +1,6 @@
+## 公開ページ
+[Webサイトを見る](https://h-satoh5416.github.io/coding-practice/)
+
 ## 模写元
   - サイト名：1-7 ミニマルな企業サイト
   - URL：https://ugokuweb.coco-factory.jp/ugokuweb/wp-content/themes/ugokuweb/data/1-7/1-7.html
